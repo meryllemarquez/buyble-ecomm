@@ -1,1 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Frontend build files
+.next/
+dist/
+out/
+
+# Java build files
+target/
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
