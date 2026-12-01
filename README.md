@@ -17,7 +17,7 @@ creative essentials, and unexpected everyday finds.
 | Marquez, Merylle Joy | @meryllemarquez | Product Owner / Project Manager |
 | Dulfo, Ranz Norvin | @plusranz | Backend Developer |
 | Luis, Mikyla Jean | @mikylaJean | Frontend Developer |
-| Gulane, John Rey | @PsychoMan05 | QA / Scrum Master |
+| Gulane, John Rey | @Gulane-itu | QA / Scrum Master |
 | Dela Cruz, Russel | @winterightt | QA / Tester |
 
 
